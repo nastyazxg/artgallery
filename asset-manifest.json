@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/artgallery/static/css/main.b372bfa0.css",
+    "main.js": "/artgallery/static/js/main.11d5bf7f.js",
+    "index.html": "/artgallery/index.html",
+    "main.b372bfa0.css.map": "/artgallery/static/css/main.b372bfa0.css.map",
+    "main.11d5bf7f.js.map": "/artgallery/static/js/main.11d5bf7f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b372bfa0.css",
+    "static/js/main.11d5bf7f.js"
+  ]
+}
